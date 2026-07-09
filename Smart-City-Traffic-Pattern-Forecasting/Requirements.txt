@@ -1,0 +1,14 @@
+
+# Smart City Traffic Pattern Forecasting
+# Python Dependencies
+
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+joblib
+jupyter
+notebook
+ipykernel
+ #pip install -r requirements.txt  Usage: This command will install all the dependencies listed in the requirements.txt file.
